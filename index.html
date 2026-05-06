@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brother PT-E850TKW 雙引擎線號標籤機 - 專業首選</title>
+    <style>
+        /* 基礎樣式設定 */
+        body { font-family: "Microsoft JhengHei", Helvetica, Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; background-color: #f9f9f9; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; background: white; }
+        
+        /* 頁首標題區 */
+        .header { background: #0052A4; color: white; text-align: center; padding: 50px 20px; }
+        .header h1 { margin: 0; font-size: 2.5em; letter-spacing: 2px; }
+        .header p { margin: 10px 0 0; font-size: 1.2em; opacity: 0.9; }
+
+        /* 商品首頁大圖區 (Hero Image) */
+        .hero-section { text-align: center; padding: 20px 0; margin-bottom: 30px; }
+        .hero-section img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+
+        /* 影音區塊：設定 2x2 排列 */
+        .video-section {
+            display: flex;
+            flex-wrap: wrap; /* 允許折行 */
+            justify-content: center; /* 置中 */
+            gap: 20px; /* 影片之間的間距 */
+            padding: 20px 0;
+        }
+
+        .video-wrapper {
+            /* 電腦版寬度：50% 減去間距，達成一排兩個 */
+            width: calc(50% - 20px); 
+            min-width: 300px; /* 確保小螢幕不會縮太小 */
+            margin-bottom: 30px;
+        }
+
+        .video-subtitle {
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            background: #f0f0f0;
+            padding: 8px;
+            border-radius: 5px;
+            border-left: 5px solid #0052A4;
+        }
+
+        /* 手機版調整：變成一排一個 */
+        @media (max-width: 768px) {
+            .video-wrapper {
+                width: 100%; /* 手機看時撐滿寬度 */
+            }
+        }
+         /* 影片包裝盒與小標題樣式 */
+        .video-wrapper {
+            flex: 1;
+            min-width: 300px;
+            margin-bottom: 20px;
+        }
+        .video-subtitle {
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            background: #f0f0f0;
+            padding: 8px;
+            border-radius: 5px;
+            border-left: 5px solid #0052A4; /* Brother 藍色邊框 */
+        }
+          
+
+
+        /* 產品特點區 (圖文並排) */
+        .product-info { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding: 40px 0; border-top: 1px solid #eee; }
+        .product-info-text { flex: 1; min-width: 300px; }
+        .product-info-image { flex: 1; min-width: 300px; text-align: center; }
+        .product-info-image img { max-width: 100%; border-radius: 8px; }
+        
+        .features { list-style: none; padding: 0; }
+        .features li { margin-bottom: 12px; font-size: 1.1em; display: flex; align-items: center; }
+        .features li::before { content: "✔"; color: #28a745; font-weight: bold; margin-right: 15px; font-size: 1.2em; }
+
+        /* 產品型錄區 */
+        .catalog-section { text-align: center; padding: 40px 0; background: #f4f4f4; border-radius: 8px; margin-top: 30px; }
+        .catalog-section img { max-width: 100%; width: 850px; border: 1px solid #ddd; margin-top: 20px; transition: 0.3s; }
+        .catalog-section img:hover { transform: scale(1.01); }
+
+
+   /* 應用情境區樣式 */
+        .scenario-section { padding: 40px 20px; background-color: #fff; text-align: center; }
+        .scenario-grid { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 20px; 
+            margin-top: 20px; 
+        }
+        .scenario-item { 
+            flex: 1; 
+            min-width: 280px; 
+            max-width: 350px; 
+            background: #f9f9f9; 
+            border-radius: 8px; 
+            overflow: hidden; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+        }
+        .scenario-item img { width: 100%; height: auto; display: block; }
+        .scenario-caption { padding: 12px; font-weight: bold; color: #333; font-size: 1em; }
+
+
+
+
+        /* 頁尾 */
+        .footer { text-align: center; padding: 40px 20px; background: #333; color: white; margin-top: 50px; }
+        .footer p { margin: 5px 0; font-size: 0.9em; opacity: 0.8; }
+
+        /* 回頁首按鈕樣式 */
+        #backToTop {
+            display: none; /* 預設隱藏，滾動後顯示 */
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            border: none;
+            outline: none;
+            background-color: #0052A4; /* 使用與標題一致的 Brother 藍色 */
+            color: white;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+        #backToTop:hover {
+            
+            transform: scale(1.1);
+        }
+
+
+
+
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.8em; }
+            .video-container { padding-bottom: 56.25%; } /* 手機改為 16:9 堆疊 */
+            .product-info { flex-direction: column-reverse; }
+        }
+/* 型錄區按鈕與提示樣式 */
+        .catalog-header { margin-bottom: 25px; }
+        .download-btn {
+            display: inline-block;
+            background-color: #d9534f; /* PDF 專屬紅色 */
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            transition: background 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .download-btn:hover { background-color: #c9302c; }
+        .click-tip {
+            color: #666;
+            font-size: 0.95em;
+            display: block;
+        }
+        /* 讓型錄圖片在並排時更有質感 */
+        .catalog-images img {
+            margin: 10px;
+            border: 1px solid #ddd;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. 標題與視覺首圖 -->
+    <div class="header">
+        <h1>Brother PT-E850TKW</h1>
+        <p>雙引擎旗艦旗艦級線號標籤印字機 | 專業電控工程首選</p>
+    </div>
+
+    <div class="container">
+        
+        <!-- 2. 商品首頁大圖 (您做的大圖放這裡) -->
+        <section class="hero-section">
+            <img src="PT-E850TKW-TOP.jpg" alt="Brother PT-E850TKW 首頁大圖">
+        </section>
+
+     <!-- 3. 影音介紹區 (4影片 2x2 配置) -->
+        <h2 class="section-title">影音直擊：專業功能全解析</h2>
+        <div class="video-section">
+            
+            <!-- 影片 1：雙引擎介紹 -->
+            <div class="video-wrapper">
+                <div class="video-subtitle">Brother PT-E850TKW 套管標籤 雙列印模組 線號印字機</div>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/CG7AbvhrqRo&t=16s" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <!-- 影片 2：高速列印實測 -->
+            <div class="video-wrapper">
+                <div class="video-subtitle">如何使用 Brother PT-E850TKW 套管標籤線號印字機 列印套管</div>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/RVYm3xSRMg4" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <!-- 影片 3：手機 APP 應用 -->
+            <div class="video-wrapper">
+                <div class="video-subtitle">如何在行動裝置上使用 Brother Pro Label Tool app 列印套管</div>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/RH9r65einj8&t=2s" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <!-- 影片 4：資料庫轉檔教學 -->
+            <div class="video-wrapper">
+                <div class="video-subtitle">TZe 專業多功能標籤帶系列，持久耐用，居家工商好幫手</div>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/xOn4Vmk37HQ" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </div>
+        </div>
+
+        <!-- 4. 產品核心優勢 -->
+        <section class="product-info">
+            <div class="product-info-text">
+                <h2 style="color:#0052A4;">雙列印模組：效率無可取代</h2>
+               <ul class="features">
+    <li>雙引擎模組革命：可同時安裝套管與標籤色帶，無須手動換料，作業效率提升 2 倍。</li>
+    <li>極速工業生產力：套管列印 40 (mm/sec)、標籤列印 60(mm/sec)，並支援 360dpi高解析度。</li>
+    <li>Excel 自動轉檔：支援連線電腦讀取資料庫，數百組標籤一鍵輸出，大幅減少人工輸入錯誤。</li>
+    <li>專業半切裁刀：具備自動連續半切功能，線號排列整齊不散亂，施工現場更省心。</li>
+    <li>全環境防護標籤：TZe 護貝標籤抗紫外線、防水、耐化學藥品、耐溫耐高低溫（-50℃至300℃）。</li>
+</ul>
+            </div>
+            <div class="product-info-image">
+                <!-- 建議放雙引擎開蓋特寫圖 -->
+                <img src="PT-E850TKW-2.jpg" alt="Brother PT-E850TKW 雙列印模組">
+            </div>
+        </section>
+
+        <!-- 5. 產品型錄區 -->
+        <section class="catalog-section">
+            <div class="catalog-header">
+                <h2 style="color:#333;">專業型錄與詳細規格</h2>
+                
+                <!-- 下載 PDF 按鈕 -->
+                <a href="PT-E850TKW.pdf" target="_blank" class="download-btn">
+                    📥 下載完整 Brother PT-E850TKW PDF 型錄
+                </a>
+                
+                <p class="click-tip">💡 溫馨提示：點擊下方圖片可直接預覽高解析度規格</p>
+            </div>
+
+            <div class="catalog-images">
+                <!-- 每一張圖都用 <a> 包起來，點擊即可開啟大圖 -->
+                <a href="PT-E850TKW-catalog1.jpg" target="_blank"><img src="PT-E850TKW-catalog1.jpg" style="width:45%; max-width:400px;"></a>
+                <a href="PT-E850TKW-catalog2.jpg" target="_blank"><img src="PT-E850TKW-catalog2.jpg" style="width:45%; max-width:400px;"></a>
+                <a href="PT-E850TKW-catalog3.jpg" target="_blank"><img src="PT-E850TKW-catalog3.jpg" style="width:45%; max-width:400px;"></a>
+                <a href="PT-E850TKW-catalog4.jpg" target="_blank"><img src="PT-E850TKW-catalog4.jpg" style="width:45%; max-width:400px;"></a>
+            </div>
+        </section>
+
+<!-- 6. 應用情境展示區 -->
+        <section class="scenario-section">
+            <h2 style="color:#0052A4;">專業應用場景：電控工程的最佳夥伴</h2>
+            <p>PT-E850TKW 雙引擎設計，滿足各種嚴苛施工標示需求</p>
+            
+            <div class="scenario-grid">
+                <!-- 情境 1：TZe-SL 纏繞護貝標籤帶 -->
+                <div class="scenario-item">
+                    <img src="tze-sl.jpg" alt="TZe-SL 纏繞護貝標籤帶">
+                    <div class="scenario-caption">TZe-SL 纏繞護貝標籤帶</div>
+                </div>
+
+                <!-- 情境 2：線纜套管 -->
+                <div class="scenario-item">
+                    <img src="HSE.jpg" alt="線纜套管">
+                    <div class="scenario-caption">🏷️ 專業線纜套管列印 </div>
+                </div>
+
+                <!-- 情境 3：TZe-FLe -->
+                <div class="scenario-item">
+                    <img src="scenario-3.jpg" alt="TZe-FLe 定型旗幟標籤帶">
+                    <div class="scenario-caption">適用於光纖電纜/div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 5.5 LINE 聯絡區塊 -->
+        <section class="line-section">
+            <h3>💬 有採購需求？立即加入官方 LINE</h3>
+            <p>掃描下方 QR Code 或點擊按鈕，由專人為您服務</p>
+            
+            <!-- 請將 line-qrcode.png 換成您的 QR Code 檔名 -->
+           <img src="https://qr-official.line.me/gs/M_hqg2402i_GW.png?oat_content=qr">
+            
+            <br>
+            
+           <a href="https://lin.ee/VTB8veZ"><img src="https://scdn.line-apps.com/n/line_add_friends/btn/zh-Hant.png" alt="加入好友" height="36" border="0"></a>
+        </section>
+
+
+
+
+    </div>
+
+    <!-- 6. 頁尾資訊 -->
+    <div class="footer">
+        <h3>中區授權經銷商/維修中心 </h3>
+        <p>如果您對 Brother PT-E850TKW 有任何採購需求，<BR>歡迎與我們聯繫</p>
+        <p>&copy; 2026 亞登行數位科技有限公司 | 服務專線：04-3509-1399</p>
+        <p>地址：406 台中市北屯區環中東路982-20號</p>
+    </div>
+<button onclick="topFunction()" id="backToTop" title="回頁首">⬆</button>
+<script>
+        // 取得按鈕元件
+        let mybutton = document.getElementById("backToTop");
+
+        // 當使用者向下滾動 300px 時，顯示按鈕
+        window.onscroll = function() {scrollFunction()};
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        // 當點擊按鈕時，平滑捲動到頁面頂部
+        function topFunction() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth' // 平滑捲動效果
+            });
+        }
+    </script>
+</body>
+</html>
